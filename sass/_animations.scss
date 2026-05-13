@@ -1,0 +1,213 @@
+// ========================================
+// ANIMACIONES GENERALES
+// ========================================
+
+.card,
+.about-text,
+.contact-form,
+.contact-info,
+.hero-text,
+.hero-img,
+.service-card,
+.value-card{
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+    transition: all 0.8s ease;
+}
+
+
+// ========================================
+// CLASE ACTIVADA POR JS
+// ========================================
+
+.show{
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+// ========================================
+// HOVER TARJETAS
+// ========================================
+
+.card,
+.service-card,
+.value-card{
+
+    transition: 0.4s ease;
+
+    &:hover{
+
+        transform: translateY(-10px);
+
+        box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+}
+
+
+// ========================================
+// HEADER SCROLL EFFECT
+// ========================================
+
+.header{
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    transition: 0.3s ease;
+}
+
+.header.active{
+
+    background: rgba(15,23,42,0.95);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+
+// ========================================
+// FADE IN
+// ========================================
+
+@keyframes fadeIn{
+
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+    }
+}
+
+
+// ========================================
+// SLIDE UP
+// ========================================
+
+@keyframes slideUp{
+
+    from{
+
+        opacity: 0;
+
+        transform: translateY(50px);
+    }
+
+    to{
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+// ========================================
+// ZOOM IN
+// ========================================
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity: 0;
+
+        transform: scale(0.8);
+    }
+
+    to{
+
+        opacity: 1;
+
+        transform: scale(1);
+    }
+}
+
+
+// ========================================
+// HERO ANIMATIONS
+// ========================================
+
+.hero-text{
+
+    animation: slideUp 1s ease forwards;
+}
+
+.hero-img{
+
+    animation: zoomIn 1.2s ease forwards;
+}
+
+
+// ========================================
+// BOTONES ANIMADOS
+// ========================================
+
+.btn-header,
+.btn-hero,
+button{
+
+    transition: 0.3s ease;
+
+    &:hover{
+
+        transform: translateY(-3px);
+
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+}
+
+
+// ========================================
+// ICONOS
+// ========================================
+
+.card i,
+.service-card i,
+.value-card i{
+
+    transition: 0.4s ease;
+}
+
+.card:hover i,
+.service-card:hover i,
+.value-card:hover i{
+
+    transform: scale(1.15) rotate(5deg);
+}
+
+
+// ========================================
+// WHATSAPP FLOAT
+// ========================================
+
+.whatsapp{
+
+    animation: floatWhatsapp 2s infinite ease-in-out;
+}
+
+@keyframes floatWhatsapp{
+
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-8px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}

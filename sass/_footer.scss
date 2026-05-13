@@ -1,0 +1,19 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    background: $dark;
+    color: $white;
+
+    padding: 40px 10%;
+
+    .socials {
+
+        i {
+            font-size: 25px;
+            margin-right: 10px;
+        }
+    }
+}

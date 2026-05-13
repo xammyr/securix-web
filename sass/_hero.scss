@@ -1,0 +1,39 @@
+.hero {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+
+    align-items: center;
+
+    padding: 80px 10%;
+    gap: 40px;
+
+    background: $light;
+
+    .hero-text {
+
+        h1 {
+            font-size: 3rem;
+            color: $dark;
+        }
+
+        p {
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+
+        .btn-hero {
+            @include button;
+
+            background: $primary;
+            color: $white;
+        }
+    }
+
+    .hero-img {
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+        }
+    }
+}

@@ -1,0 +1,38 @@
+.whatsapp{
+
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    width: 65px;
+    height: 65px;
+
+    background: #25d366;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    font-size: 2rem;
+
+    text-decoration: none;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    z-index: 1000;
+
+    transition: 0.3s;
+
+    &:hover{
+
+        transform: scale(1.1);
+
+        background: #1ebe5d;
+    }
+}

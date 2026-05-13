@@ -1,0 +1,25 @@
+@import 'variables';
+@import 'mixins';
+@import 'header';
+@import 'hero';
+@import 'cards';
+@import 'about';
+@import 'servicesPage';
+@import 'contact';
+@import 'footer';
+@import 'responsive';
+@import 'whatsapp';
+@import 'animations';
+@import 'alert';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #fff;
+}
